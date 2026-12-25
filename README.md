@@ -16,7 +16,6 @@ Claude Code か Codex に、こう頼んでください。
 |---|---|
 | [`muryou-de-dasu-omise-site/`](muryou-de-dasu-omise-site/) | 決めごとの一枚から、お店のサイトを作って無料で公開する型 |
 | [`data/monthly-fee.csv`](data/monthly-fee.csv) | 置き場所、データの保存先、ネットショップの三つを足した月額 |
-| [`data/free-messages.csv`](data/free-messages.csv) | ひと月に無料で送れる数 |
 | [`sources.md`](sources.md) | 記事に出てきた事実の出典 |
 
 ふだん使っているCLIの一式は [one-chat-kit](https://github.com/MGC-inc/one-chat-kit) にあります。MITライセンス。使ってみて分かったことがあれば、Issues に書いてもらえるとうれしいです。
